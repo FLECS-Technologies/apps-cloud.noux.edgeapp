@@ -1,6 +1,6 @@
 services:
   nc-edge:
-    image: read.dev.registry.noux.cloud/nc_edge:2.4.1
+    image: read.dev.registry.noux.cloud/nc_edge:2.6.2
     cap_add:
       - NET_ADMIN
     devices:
